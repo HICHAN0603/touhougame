@@ -1,0 +1,255 @@
+{
+  "maps": [
+    {
+      "reference": "7002",
+      "map_id": 545,
+      "changed_cells": 404,
+      "full_pillars": 6,
+      "sha256": "5d9c97872833f66523929d2e4cd23f138b8717e9a400803c85a6a70480184ffe",
+      "mean_rgb_difference": 0.24201711121632996
+    },
+    {
+      "reference": "7003",
+      "map_id": 546,
+      "changed_cells": 333,
+      "full_pillars": 3,
+      "sha256": "6336c779bd6c6f2ac9deef43aea1a957f552c23c0e3e59612492b3ecb5462cf8",
+      "mean_rgb_difference": 0.2028616898148148
+    },
+    {
+      "reference": "7004",
+      "map_id": 547,
+      "changed_cells": 235,
+      "full_pillars": 3,
+      "sha256": "d7025f6a16da1311a50578d987257fc819329d8eb7946abb107ad467e7f9e13a",
+      "mean_rgb_difference": 0.17629527698863637
+    },
+    {
+      "reference": "7005",
+      "map_id": 548,
+      "changed_cells": 20,
+      "full_pillars": 0,
+      "sha256": "ee8918183aa9956b452c135a1586c739c1a3333926cfa10b1826a9a3a1dc47e4",
+      "mean_rgb_difference": 0.490672607421875
+    },
+    {
+      "reference": "7006",
+      "map_id": 549,
+      "changed_cells": 20,
+      "full_pillars": 0,
+      "sha256": "aea890f3ddadbb5f2153e093f064b5c0e0667c6a462f508b338149bcbc69fe90",
+      "mean_rgb_difference": 0.5001167805989584
+    },
+    {
+      "reference": "7007",
+      "map_id": 550,
+      "changed_cells": 20,
+      "full_pillars": 0,
+      "sha256": "1ed7ec48f9e2f151e991e196c3f5471f42bd3f07507f79e306ca626a03960f91",
+      "mean_rgb_difference": 0.41714314778645833
+    },
+    {
+      "reference": "7008",
+      "map_id": 551,
+      "changed_cells": 20,
+      "full_pillars": 0,
+      "sha256": "a83f878e483e51c5046af417365ab219c34cd9eb5a66cc5722f0665a0fcf9737",
+      "mean_rgb_difference": 0.46456298828125
+    },
+    {
+      "reference": "7009",
+      "map_id": 552,
+      "changed_cells": 20,
+      "full_pillars": 0,
+      "sha256": "0dfce6574598c308b9aecf3d917d83d994141a0ebae6d0008d1e18f4d1878525",
+      "mean_rgb_difference": 0.41620524088541666
+    },
+    {
+      "reference": "7010",
+      "map_id": 553,
+      "changed_cells": 53,
+      "full_pillars": 0,
+      "sha256": "794a37c268255f19dd372d5ca041e3a9fd3749e02938be57a4b096fbbe8fa048",
+      "mean_rgb_difference": 0.45034912109375
+    },
+    {
+      "reference": "7011",
+      "map_id": 554,
+      "changed_cells": 150,
+      "full_pillars": 2,
+      "sha256": "72b3ad4d1a85fb3c1c1a14d478e9ebff686f441cd63579f78b82b5f36b449072",
+      "mean_rgb_difference": 0.5918621905438312
+    },
+    {
+      "reference": "7012",
+      "map_id": 555,
+      "changed_cells": 527,
+      "full_pillars": 6,
+      "sha256": "5d59329200300274e2fd8188eca36b9015e780246b3f34af4b7fffc3474f170d",
+      "mean_rgb_difference": 0.4398120180492666
+    },
+    {
+      "reference": "7013",
+      "map_id": 556,
+      "changed_cells": 185,
+      "full_pillars": 2,
+      "sha256": "533cbc873aad285525d5020e452b7ec00319b57c8ba9a6a084da58cced2c853c",
+      "mean_rgb_difference": 0.7165798611111112
+    },
+    {
+      "reference": "7014",
+      "map_id": 557,
+      "changed_cells": 149,
+      "full_pillars": 2,
+      "sha256": "3df253fe50e9869968c74b862b6ad5a6d95479faa43314579a36933a94824e45",
+      "mean_rgb_difference": 0.44955678582511405
+    },
+    {
+      "reference": "7015",
+      "map_id": 558,
+      "changed_cells": 302,
+      "full_pillars": 9,
+      "sha256": "20d40e6a82c7540f2e16c0eb5bf64e72a9cf7e825576d6a55cac00564e85d47c",
+      "mean_rgb_difference": 0.5886617024739583
+    },
+    {
+      "reference": "7016",
+      "map_id": 559,
+      "changed_cells": 143,
+      "full_pillars": 5,
+      "sha256": "13103b010f17579079e2f55ff0f8348328a7d1afdd22def996d07764a8301e69",
+      "mean_rgb_difference": 0.8419920651237469
+    },
+    {
+      "reference": "7017",
+      "map_id": 560,
+      "changed_cells": 112,
+      "full_pillars": 4,
+      "sha256": "048d4f14d16e559b6f52e5debcb8ec03f359f13d2dcc7b1ed8baf1ff3b091ac4",
+      "mean_rgb_difference": 1.0181475151909722
+    },
+    {
+      "reference": "7018",
+      "map_id": 561,
+      "changed_cells": 12,
+      "full_pillars": 0,
+      "sha256": "3d138c5fb1f0044dded766c8155bc511db961d9ba88f28c2a369b72263168290",
+      "mean_rgb_difference": 0.5571518132716049
+    },
+    {
+      "reference": "7019",
+      "map_id": 562,
+      "changed_cells": 42,
+      "full_pillars": 1,
+      "sha256": "9f2390616a46b4a6f5cd9fdcf46e8b70d791d6b342062e0b58a7384d0bafcc7c",
+      "mean_rgb_difference": 0.61222412109375
+    },
+    {
+      "reference": "7020",
+      "map_id": 563,
+      "changed_cells": 0,
+      "full_pillars": 0,
+      "sha256": "1bf9d9820f3336cf4bd989a59c97aab1d4552744299025061c4ef18bd85ca079",
+      "mean_rgb_difference": 0.42454044892881243
+    },
+    {
+      "reference": "7021",
+      "map_id": 564,
+      "changed_cells": 42,
+      "full_pillars": 1,
+      "sha256": "fdee6f27618ad462800e2db25f7e2d4bbb348050e941a64f2bb290b581b8b1fc",
+      "mean_rgb_difference": 0.6086307779947917
+    },
+    {
+      "reference": "7022",
+      "map_id": 565,
+      "changed_cells": 62,
+      "full_pillars": 1,
+      "sha256": "b2981b2d73aba766e665529c9e6af15e8dfe161530cd5a03a2c6555ae67b6dce",
+      "mean_rgb_difference": 0.640235595703125
+    },
+    {
+      "reference": "7023",
+      "map_id": 566,
+      "changed_cells": 31,
+      "full_pillars": 1,
+      "sha256": "bc0fae365f149a01d875b6865106bbde0fcc3fb60da7cae1b9f54b417ab61a44",
+      "mean_rgb_difference": 0.56939697265625
+    },
+    {
+      "reference": "7024",
+      "map_id": 567,
+      "changed_cells": 0,
+      "full_pillars": 0,
+      "sha256": "ae18ca197b865c616c9c5bb102c5a9224290b769dfea60a3608f23aa13ebb3a3",
+      "mean_rgb_difference": 0.51533447265625
+    },
+    {
+      "reference": "7051",
+      "map_id": 568,
+      "changed_cells": 207,
+      "full_pillars": 5,
+      "sha256": "e66fe25f8a7d3e7ea62e08b5bedb8b345d4d738f83e94b0bd8e6af91bda96a97",
+      "mean_rgb_difference": 0.4898476058873892
+    },
+    {
+      "reference": "7052",
+      "map_id": 569,
+      "changed_cells": 219,
+      "full_pillars": 5,
+      "sha256": "74e9235aea5d01a7aa3d402fde3703912302eb3c737ab22b4d0cc712488f18bb",
+      "mean_rgb_difference": 0.543754419843708
+    },
+    {
+      "reference": "7053",
+      "map_id": 570,
+      "changed_cells": 214,
+      "full_pillars": 5,
+      "sha256": "8ae91328e0034bf4babac743c3adfcd9e5881a8cc5d36f197b4c6cdf6ea0be3c",
+      "mean_rgb_difference": 0.5148353955773234
+    },
+    {
+      "reference": "7054",
+      "map_id": 571,
+      "changed_cells": 122,
+      "full_pillars": 2,
+      "sha256": "7cdbb1cea2eef51597e750475a70db18677d47bbad87aaebe5abe356e18e45af",
+      "mean_rgb_difference": 0.4653889781570134
+    },
+    {
+      "reference": "7055",
+      "map_id": 572,
+      "changed_cells": 84,
+      "full_pillars": 3,
+      "sha256": "a417f1e3cfcbd795e0cf0ac6d77c8cd29f50e53c331e876b1cd93754a6b2b067",
+      "mean_rgb_difference": 0.7040732185385505
+    },
+    {
+      "reference": "7056",
+      "map_id": 573,
+      "changed_cells": 305,
+      "full_pillars": 10,
+      "sha256": "c91f8766ff2a3c7f3f057bea84b0fc229937ed945330aa5e7a4144be36e2fde6",
+      "mean_rgb_difference": 0.6848548372885338
+    },
+    {
+      "reference": "7057",
+      "map_id": 574,
+      "changed_cells": 119,
+      "full_pillars": 2,
+      "sha256": "a828aa26996834d249a18d95d2612634a2562a22c90b881458d13b8be624fd42",
+      "mean_rgb_difference": 0.472424745333274
+    }
+  ],
+  "checked_maps": 30,
+  "changed_maps": 28,
+  "changed_cells": 4152,
+  "full_pillars": 78,
+  "protected_files": 1023,
+  "tilesets_unchanged": true,
+  "map_infos_unchanged": true,
+  "unrelated_maps_unchanged": true,
+  "events_unchanged": true,
+  "added_graphics": 0,
+  "note": "完整柱子使用原生4x7格1376–1427（每行4格）；岸边用112号原生完整斜边和转角。阴影不再覆盖柱身结构。墙边半柱保留已有遮挡。未修改图块集或新增事件。"
+}

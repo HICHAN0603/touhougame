@@ -1,0 +1,328 @@
+[
+  {
+    "map_id": 545,
+    "fixes": []
+  },
+  {
+    "map_id": 546,
+    "fixes": [
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 39,
+        "y": 27,
+        "tiles": [
+          507,
+          1383,
+          608
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 35,
+        "y": 72,
+        "tiles": [
+          483,
+          1788,
+          608
+        ]
+      }
+    ]
+  },
+  {
+    "map_id": 547,
+    "fixes": []
+  },
+  {
+    "map_id": 548,
+    "fixes": []
+  },
+  {
+    "map_id": 554,
+    "fixes": [
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 9,
+        "y": 10,
+        "tiles": [
+          497,
+          1383,
+          608
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 8,
+        "y": 11,
+        "tiles": [
+          504,
+          1788,
+          0
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 7,
+        "y": 12,
+        "tiles": [
+          483,
+          1390,
+          608
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 6,
+        "y": 13,
+        "tiles": [
+          490,
+          1397,
+          608
+        ]
+      }
+    ]
+  },
+  {
+    "map_id": 555,
+    "fixes": [
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 86,
+        "y": 10,
+        "tiles": [
+          498,
+          1492,
+          0
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 80,
+        "y": 11,
+        "tiles": [
+          504,
+          1404,
+          608
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 87,
+        "y": 11,
+        "tiles": [
+          507,
+          1501,
+          608
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 31,
+        "y": 12,
+        "tiles": [
+          483,
+          1390,
+          608
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 30,
+        "y": 13,
+        "tiles": [
+          490,
+          1397,
+          0
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 29,
+        "y": 14,
+        "tiles": [
+          497,
+          1404,
+          608
+        ]
+      }
+    ]
+  },
+  {
+    "map_id": 556,
+    "fixes": [
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 9,
+        "y": 11,
+        "tiles": [
+          505,
+          1383,
+          608
+        ]
+      }
+    ]
+  },
+  {
+    "map_id": 557,
+    "fixes": [
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 55,
+        "y": 25,
+        "tiles": [
+          491,
+          1383,
+          608
+        ]
+      }
+    ]
+  },
+  {
+    "map_id": 558,
+    "fixes": []
+  },
+  {
+    "map_id": 559,
+    "fixes": []
+  },
+  {
+    "map_id": 560,
+    "fixes": []
+  },
+  {
+    "map_id": 561,
+    "fixes": []
+  },
+  {
+    "map_id": 562,
+    "fixes": []
+  },
+  {
+    "map_id": 563,
+    "fixes": []
+  },
+  {
+    "map_id": 564,
+    "fixes": []
+  },
+  {
+    "map_id": 565,
+    "fixes": []
+  },
+  {
+    "map_id": 566,
+    "fixes": []
+  },
+  {
+    "map_id": 567,
+    "fixes": []
+  },
+  {
+    "map_id": 568,
+    "fixes": []
+  },
+  {
+    "map_id": 569,
+    "fixes": [
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 30,
+        "y": 12,
+        "tiles": [
+          482,
+          1390,
+          0
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 29,
+        "y": 13,
+        "tiles": [
+          489,
+          1404,
+          608
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 31,
+        "y": 40,
+        "tiles": [
+          483,
+          1781,
+          608
+        ]
+      }
+    ]
+  },
+  {
+    "map_id": 570,
+    "fixes": [
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 37,
+        "y": 11,
+        "tiles": [
+          505,
+          1701,
+          0
+        ]
+      },
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 36,
+        "y": 40,
+        "tiles": [
+          480,
+          1492,
+          608
+        ]
+      }
+    ]
+  },
+  {
+    "map_id": 571,
+    "fixes": [
+      {
+        "kind": "shore_integrity_before_lighting",
+        "x": 9,
+        "y": 48,
+        "tiles": [
+          481,
+          1383,
+          608
+        ]
+      },
+      {
+        "kind": "wall_end_native_sequence",
+        "x": 9,
+        "y": 26,
+        "source": 1411
+      },
+      {
+        "kind": "wall_end_native_sequence",
+        "x": 9,
+        "y": 27,
+        "source": 1419
+      },
+      {
+        "kind": "wall_end_native_sequence",
+        "x": 9,
+        "y": 28,
+        "source": 1427
+      }
+    ]
+  },
+  {
+    "map_id": 572,
+    "fixes": []
+  },
+  {
+    "map_id": 573,
+    "fixes": []
+  },
+  {
+    "map_id": 574,
+    "fixes": []
+  }
+]

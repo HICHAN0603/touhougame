@@ -1,0 +1,30 @@
+{
+  "source": "E:\\东方拾梦录2.0\\东方拾梦录2.0\\Graphics\\Autotiles\\W李塔001.png",
+  "output": "E:\\东方拾梦录2.0\\东方拾梦录2.0\\Graphics\\Autotiles\\W李塔001_RMXP河流.png",
+  "size": [
+    96,
+    128
+  ],
+  "frames": 1,
+  "source_sha256": "769da1293b6769377bf10c67e2411c1a5bd6558c83068bbdda641d0f6e675e05",
+  "source_unchanged": true,
+  "method": "Exact pixel crops only; no recolouring, scaling or generation. First 256x192 source group; unused parent tile transparent.",
+  "concave_corner_sources": [
+    [
+      192,
+      64
+    ],
+    [
+      176,
+      64
+    ],
+    [
+      192,
+      48
+    ],
+    [
+      176,
+      48
+    ]
+  ]
+}

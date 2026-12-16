@@ -1,0 +1,439 @@
+[
+  {
+    "map_id": 545,
+    "fixes": [
+      {
+        "x": 23,
+        "y": 34,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 61,
+        "y": 34,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 51,
+        "y": 40,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 33,
+        "y": 50,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 25,
+        "y": 52,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 546,
+    "fixes": [
+      {
+        "x": 22,
+        "y": 29,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 39,
+        "y": 29,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 22,
+        "y": 79,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 547,
+    "fixes": [
+      {
+        "x": 50,
+        "y": 29,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 39,
+        "y": 56,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 548,
+    "fixes": [
+      {
+        "x": 11,
+        "y": 12,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 51,
+        "y": 12,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 90,
+        "y": 12,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 11,
+        "y": 47,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 51,
+        "y": 47,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 90,
+        "y": 47,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 554,
+    "fixes": [
+      {
+        "x": 9,
+        "y": 12,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 555,
+    "fixes": [
+      {
+        "x": 81,
+        "y": 12,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 32,
+        "y": 13,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 67,
+        "y": 16,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 70,
+        "y": 27,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 58,
+        "y": 52,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 41,
+        "y": 66,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 556,
+    "fixes": [
+      {
+        "x": 9,
+        "y": 13,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 77,
+        "y": 13,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 43,
+        "y": 23,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 33,
+        "y": 25,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 27,
+        "y": 27,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 60,
+        "y": 27,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 557,
+    "fixes": [
+      {
+        "x": 9,
+        "y": 13,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 77,
+        "y": 13,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 43,
+        "y": 21,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 27,
+        "y": 27,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 55,
+        "y": 27,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 558,
+    "fixes": []
+  },
+  {
+    "map_id": 559,
+    "fixes": []
+  },
+  {
+    "map_id": 560,
+    "fixes": []
+  },
+  {
+    "map_id": 561,
+    "fixes": []
+  },
+  {
+    "map_id": 562,
+    "fixes": [
+      {
+        "x": 11,
+        "y": 15,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 563,
+    "fixes": []
+  },
+  {
+    "map_id": 564,
+    "fixes": [
+      {
+        "x": 13,
+        "y": 11,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 565,
+    "fixes": [
+      {
+        "x": 13,
+        "y": 11,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 5,
+        "y": 16,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 21,
+        "y": 16,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 566,
+    "fixes": []
+  },
+  {
+    "map_id": 567,
+    "fixes": []
+  },
+  {
+    "map_id": 568,
+    "fixes": [
+      {
+        "x": 31,
+        "y": 29,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 31,
+        "y": 59,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 569,
+    "fixes": [
+      {
+        "x": 31,
+        "y": 13,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 570,
+    "fixes": [
+      {
+        "x": 31,
+        "y": 12,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 31,
+        "y": 42,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 571,
+    "fixes": [
+      {
+        "x": 9,
+        "y": 13,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      },
+      {
+        "x": 9,
+        "y": 50,
+        "isolated_pixels": 8,
+        "preserved_shore_tile": 1399,
+        "water_underlay": 1546
+      }
+    ]
+  },
+  {
+    "map_id": 572,
+    "fixes": []
+  },
+  {
+    "map_id": 573,
+    "fixes": []
+  },
+  {
+    "map_id": 574,
+    "fixes": []
+  }
+]

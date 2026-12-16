@@ -1,0 +1,94 @@
+{
+  "maps": [
+    {
+      "reference": "5151",
+      "map_id": 538,
+      "width": 100,
+      "height": 90,
+      "tileset_id": 101,
+      "events": 0,
+      "autotile_cells": 1176,
+      "mean_rgb_difference": 0.5931450376157408,
+      "pixels_within_1": 0.9716792534722222,
+      "sha256": "9dfd1b303593747f48a95a7a0ae750e6710097eb3da5f3c531d9cc5b1293489a"
+    },
+    {
+      "reference": "5152",
+      "map_id": 539,
+      "width": 80,
+      "height": 100,
+      "tileset_id": 101,
+      "events": 0,
+      "autotile_cells": 1145,
+      "mean_rgb_difference": 0.8118375651041667,
+      "pixels_within_1": 0.963945068359375,
+      "sha256": "23f1847d3a6afc748e179282c28edeaafd94935dd6e5a6e078d8f69a96f4a354"
+    },
+    {
+      "reference": "5154",
+      "map_id": 540,
+      "width": 80,
+      "height": 80,
+      "tileset_id": 101,
+      "events": 0,
+      "autotile_cells": 764,
+      "mean_rgb_difference": 0.5693190002441406,
+      "pixels_within_1": 0.9724473571777343,
+      "sha256": "c65520de130373acbae4f8b14d19871c698d7ab46ff7905bee68399b69079832"
+    },
+    {
+      "reference": "5156",
+      "map_id": 541,
+      "width": 80,
+      "height": 100,
+      "tileset_id": 101,
+      "events": 0,
+      "autotile_cells": 743,
+      "mean_rgb_difference": 0.5459749348958334,
+      "pixels_within_1": 0.9737503662109375,
+      "sha256": "e15fff5fcaa444390c5699882c53989c19363fec84c9a469b00ae73518085267"
+    },
+    {
+      "reference": "5158",
+      "map_id": 542,
+      "width": 80,
+      "height": 100,
+      "tileset_id": 101,
+      "events": 0,
+      "autotile_cells": 1067,
+      "mean_rgb_difference": 0.7587071533203125,
+      "pixels_within_1": 0.9625714111328125,
+      "sha256": "5ed3084d4347f18a3908e3bb21d956569b235d24e2fa759caf87085892ff389d"
+    },
+    {
+      "reference": "5159",
+      "map_id": 543,
+      "width": 80,
+      "height": 80,
+      "tileset_id": 101,
+      "events": 0,
+      "autotile_cells": 504,
+      "mean_rgb_difference": 0.2346600850423177,
+      "pixels_within_1": 0.9860250854492187,
+      "sha256": "3d086bbd33af7c2830cad526435c4e30040c6b75cd277f231c7d7200c3389b98"
+    },
+    {
+      "reference": "5162",
+      "map_id": 544,
+      "width": 100,
+      "height": 80,
+      "tileset_id": 101,
+      "events": 0,
+      "autotile_cells": 617,
+      "mean_rgb_difference": 0.393779296875,
+      "pixels_within_1": 0.9816839599609375,
+      "sha256": "ddc436b33e857712205fb7d0cfca71f802879bc9ba9102f989e3dcd0580e46dc"
+    }
+  ],
+  "protected_tileset_files": 1021,
+  "tilesets_unchanged": true,
+  "existing_maps_unchanged": true,
+  "old_map_count": 533,
+  "added_graphics": 0,
+  "note": "仅使用现有101号图块及自动元件；未匹配细节按用户确认近似，出入口渐隐按用户确认省略。"
+}

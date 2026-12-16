@@ -1,0 +1,146 @@
+{
+  "maps": [
+    {
+      "reference": 4098,
+      "map_id": 592,
+      "width": 60,
+      "height": 55,
+      "water_cells": 575,
+      "new_rock_cells": 262
+    },
+    {
+      "reference": 4099,
+      "map_id": 593,
+      "width": 60,
+      "height": 55,
+      "water_cells": 504,
+      "new_rock_cells": 314
+    },
+    {
+      "reference": 4201,
+      "map_id": 594,
+      "width": 50,
+      "height": 70,
+      "water_cells": 221,
+      "new_rock_cells": 435
+    },
+    {
+      "reference": 4202,
+      "map_id": 595,
+      "width": 70,
+      "height": 50,
+      "water_cells": 511,
+      "new_rock_cells": 828
+    },
+    {
+      "reference": 4203,
+      "map_id": 596,
+      "width": 50,
+      "height": 70,
+      "water_cells": 363,
+      "new_rock_cells": 610
+    },
+    {
+      "reference": 4204,
+      "map_id": 597,
+      "width": 70,
+      "height": 70,
+      "water_cells": 688,
+      "new_rock_cells": 779
+    },
+    {
+      "reference": 4205,
+      "map_id": 598,
+      "width": 80,
+      "height": 70,
+      "water_cells": 795,
+      "new_rock_cells": 1004
+    },
+    {
+      "reference": 4206,
+      "map_id": 599,
+      "width": 60,
+      "height": 45,
+      "water_cells": 269,
+      "new_rock_cells": 419
+    },
+    {
+      "reference": 5102,
+      "map_id": 600,
+      "width": 70,
+      "height": 65,
+      "water_cells": 778,
+      "new_rock_cells": 730
+    },
+    {
+      "reference": 5104,
+      "map_id": 601,
+      "width": 80,
+      "height": 50,
+      "water_cells": 237,
+      "new_rock_cells": 708
+    },
+    {
+      "reference": 5107,
+      "map_id": 602,
+      "width": 80,
+      "height": 65,
+      "water_cells": 1321,
+      "new_rock_cells": 502
+    },
+    {
+      "reference": 5108,
+      "map_id": 603,
+      "width": 70,
+      "height": 65,
+      "water_cells": 79,
+      "new_rock_cells": 934
+    },
+    {
+      "reference": 5201,
+      "map_id": 604,
+      "width": 80,
+      "height": 70,
+      "water_cells": 0,
+      "new_rock_cells": 1217
+    },
+    {
+      "reference": 5202,
+      "map_id": 605,
+      "width": 85,
+      "height": 80,
+      "water_cells": 0,
+      "new_rock_cells": 868
+    },
+    {
+      "reference": 5203,
+      "map_id": 606,
+      "width": 85,
+      "height": 72,
+      "water_cells": 234,
+      "new_rock_cells": 1024
+    },
+    {
+      "reference": 5204,
+      "map_id": 607,
+      "width": 60,
+      "height": 50,
+      "water_cells": 0,
+      "new_rock_cells": 994
+    }
+  ],
+  "tileset_tables": {
+    "@priorities": [
+      2232,
+      2632
+    ],
+    "@passages": [
+      2232,
+      2632
+    ],
+    "@terrain_tags": [
+      2232,
+      2632
+    ]
+  }
+}

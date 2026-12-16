@@ -1,0 +1,17 @@
+{
+  "target": 1888,
+  "frame_count": 40,
+  "first_segment": [
+    1886,
+    24
+  ],
+  "second_segment": [
+    1887,
+    16
+  ],
+  "sound_effects": 0,
+  "retained_flash_timings": 4,
+  "other_animations_unchanged": true,
+  "backup": "E:\\东方拾梦录2.0\\东方拾梦录2.0\\outputs\\animation-1888-20261028\\Animations.before-20261028-222958-753363.rxdata",
+  "sha256": "357812e5ab20c0ece1540ce29ee54e07823357ccd3fc2b1679b7c2b22d22b114"
+}

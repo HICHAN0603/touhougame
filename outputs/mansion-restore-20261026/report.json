@@ -1,0 +1,78 @@
+{
+  "maps": [
+    {
+      "reference": "5122",
+      "map_id": 533,
+      "width": 100,
+      "height": 100,
+      "tileset_id": 103,
+      "events": 0,
+      "autotile_cells": 54,
+      "supplementary_cells": 311,
+      "max_rgb_difference": 1,
+      "mean_rgb_difference": 3.971354166666666e-06,
+      "sha256": "0db56519b6123bcd38efb49460f7564b180cb6b48bb6221f6647f6175d23e6fb"
+    },
+    {
+      "reference": "5126",
+      "map_id": 534,
+      "width": 80,
+      "height": 80,
+      "tileset_id": 103,
+      "events": 0,
+      "autotile_cells": 236,
+      "supplementary_cells": 221,
+      "max_rgb_difference": 1,
+      "mean_rgb_difference": 2.0345052083333333e-06,
+      "sha256": "ec25ae694f149fe35bc54e64fbc56f10571ff4c363d2f7726fd786763f801895"
+    },
+    {
+      "reference": "5128",
+      "map_id": 535,
+      "width": 80,
+      "height": 80,
+      "tileset_id": 103,
+      "events": 0,
+      "autotile_cells": 137,
+      "supplementary_cells": 83,
+      "max_rgb_difference": 0,
+      "mean_rgb_difference": 0.0,
+      "sha256": "6ad59b4124f20e02d43a0ff07abc9a98e055b1761ecd2ba216a38de45802d7e9"
+    },
+    {
+      "reference": "5132",
+      "map_id": 536,
+      "width": 80,
+      "height": 80,
+      "tileset_id": 103,
+      "events": 0,
+      "autotile_cells": 216,
+      "supplementary_cells": 240,
+      "max_rgb_difference": 1,
+      "mean_rgb_difference": 3.204345703125e-06,
+      "sha256": "cc59d6a464f06c5dc822767e01f169a8432079ca91ea8687cf696382363601a6"
+    },
+    {
+      "reference": "5135",
+      "map_id": 537,
+      "width": 100,
+      "height": 80,
+      "tileset_id": 103,
+      "events": 0,
+      "autotile_cells": 460,
+      "supplementary_cells": 230,
+      "max_rgb_difference": 1,
+      "mean_rgb_difference": 6.103515625e-07,
+      "sha256": "e32be5933ff7b19c10fadb5e5c42a61f33b317d5b7140b5c700448f89952e434"
+    }
+  ],
+  "supplementary_tiles": 505,
+  "supplementary_tiles_start": 2224,
+  "tileset_image": "Graphics\\Tilesets\\苍神缘起-红魔馆-地图还原补充20261026.png",
+  "original_tileset_image_unchanged": true,
+  "original_tile_pixels_and_attributes_unchanged": true,
+  "existing_maps_unchanged": true,
+  "other_tilesets_unchanged": true,
+  "old_map_count": 527,
+  "note": "补充图块取自参考图，包含静态家具、灯光和渐隐；碰撞采用最近原图块的设置，未在游戏内实测。"
+}

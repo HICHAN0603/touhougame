@@ -1,0 +1,310 @@
+{
+  "checked_maps": 25,
+  "confirmed_priority_black_cells": 5,
+  "repeated_floor_combinations": 39,
+  "stairs_checked": 26,
+  "complete_pillars_checked": 78,
+  "maps": [
+    {
+      "map_id": 545,
+      "note": "4格高优先度黑底；通道拱门脚部(48,32)叠加不连贯；出口光晕有差异。",
+      "repeated_floor_fragments": []
+    },
+    {
+      "map_id": 546,
+      "note": "1格高优先度黑底；窗光/出口光晕有差异。",
+      "repeated_floor_fragments": []
+    },
+    {
+      "map_id": 547,
+      "note": "斜边外缘(32,38)有竖面碎片；局部半柱和斜墙收口需连贯处理。",
+      "repeated_floor_fragments": []
+    },
+    {
+      "map_id": 548,
+      "note": "合集内6处重复墙脚组合；各房间墙根阴影有零碎收口。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 49,
+          "y": 7
+        },
+        {
+          "x": 88,
+          "y": 7
+        },
+        {
+          "x": 9,
+          "y": 42
+        },
+        {
+          "x": 49,
+          "y": 42
+        },
+        {
+          "x": 88,
+          "y": 42
+        }
+      ]
+    },
+    {
+      "map_id": 554,
+      "note": "岸边斜转角(8,11)缺少连续边线；右上半柱底部仍有局部叠加。",
+      "repeated_floor_fragments": []
+    },
+    {
+      "map_id": 555,
+      "note": "通道拱门脚部(14,44)和岸墙连接处需整理；出口光晕有差异。",
+      "repeated_floor_fragments": [
+        {
+          "x": 77,
+          "y": 7
+        },
+        {
+          "x": 9,
+          "y": 48
+        }
+      ]
+    },
+    {
+      "map_id": 556,
+      "note": "斜边外缘(64,14)残留小竖面；通道门框下缘与地面衔接需复核。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 77,
+          "y": 7
+        },
+        {
+          "x": 43,
+          "y": 18
+        },
+        {
+          "x": 21,
+          "y": 28
+        }
+      ]
+    },
+    {
+      "map_id": 557,
+      "note": "水面外缘(65,32)有整格紫色覆盖与硬切边；门框脚部有叠加错接。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 77,
+          "y": 7
+        },
+        {
+          "x": 21,
+          "y": 28
+        }
+      ]
+    },
+    {
+      "map_id": 558,
+      "note": "通道拱门脚部(28,66)、(60,66)有不自然的地面亮块；重复墙脚组合。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 77,
+          "y": 7
+        },
+        {
+          "x": 27,
+          "y": 69
+        },
+        {
+          "x": 59,
+          "y": 69
+        }
+      ]
+    },
+    {
+      "map_id": 559,
+      "note": "重复墙脚组合；出口和窗光明暗差异较明显，列为后续光影调整。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 12
+        }
+      ]
+    },
+    {
+      "map_id": 560,
+      "note": "通道拱门脚部(22,8)存在不连续叠加；柱体完整性检查通过。",
+      "repeated_floor_fragments": []
+    },
+    {
+      "map_id": 561,
+      "note": "斜边外缘(20,22)有孤立竖面碎片；重复墙脚组合。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 28
+        }
+      ]
+    },
+    {
+      "map_id": 562,
+      "note": "(9,8)地面出现墙面/柱脚碎片；左下岸边连接存在小段竖面。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "map_id": 563,
+      "note": "(9,8)地面出现墙面/柱脚碎片；左右墙脚与斜边收口需整理。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "map_id": 564,
+      "note": "(9,8)地面出现墙面/柱脚碎片；右下斜边地面有拼接碎片。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "map_id": 565,
+      "note": "(9,8)地面出现墙面/柱脚碎片；左下岸墙(3,14)向水面伸出错误竖面。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "map_id": 566,
+      "note": "(9,8)地面出现墙面/柱脚碎片；右下斜边与墙脚收口需整理。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "map_id": 567,
+      "note": "通道拱门(17,4)内侧及脚部拼接需整理；光影差异列为后续。",
+      "repeated_floor_fragments": []
+    },
+    {
+      "map_id": 568,
+      "note": "竖向岸边(36,44)与墙脚连接出现多余灰块；重复墙脚组合。",
+      "repeated_floor_fragments": [
+        {
+          "x": 49,
+          "y": 7
+        },
+        {
+          "x": 25,
+          "y": 60
+        }
+      ]
+    },
+    {
+      "map_id": 569,
+      "note": "岸边转角(30,12)不连贯，(31,40)附近水面有矩形色差；重复墙脚组合。",
+      "repeated_floor_fragments": [
+        {
+          "x": 25,
+          "y": 43
+        },
+        {
+          "x": 9,
+          "y": 54
+        },
+        {
+          "x": 49,
+          "y": 54
+        }
+      ]
+    },
+    {
+      "map_id": 570,
+      "note": "水面(31,11)附近有小黑色三角杂点；岸边与水面纹理接缝需整理。",
+      "repeated_floor_fragments": [
+        {
+          "x": 25,
+          "y": 43
+        },
+        {
+          "x": 9,
+          "y": 54
+        },
+        {
+          "x": 49,
+          "y": 54
+        }
+      ]
+    },
+    {
+      "map_id": 571,
+      "note": "竖向岸墙(9,24)出现多余砖块/遮挡，岸线不完整；重复墙脚组合。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 7
+        }
+      ]
+    },
+    {
+      "map_id": 572,
+      "note": "重复墙脚组合；出口光晕和墙根阴影收口有差异。",
+      "repeated_floor_fragments": [
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 53,
+          "y": 7
+        }
+      ]
+    },
+    {
+      "map_id": 573,
+      "note": "完整柱体检查通过；(37,8)存在重复墙脚组合，墙根阴影需整理。",
+      "repeated_floor_fragments": [
+        {
+          "x": 37,
+          "y": 8
+        }
+      ]
+    },
+    {
+      "map_id": 574,
+      "note": "通道拱门脚部(26,9)有叠加色块；(23,10)重复墙脚组合。",
+      "repeated_floor_fragments": [
+        {
+          "x": 23,
+          "y": 10
+        }
+      ]
+    }
+  ],
+  "read_only": true
+}

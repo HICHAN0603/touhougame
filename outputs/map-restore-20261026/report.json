@@ -1,0 +1,60 @@
+{
+  "maps": [
+    {
+      "reference": "5304",
+      "map_id": 533,
+      "file": "Data\\Map533.rxdata",
+      "width": 100,
+      "height": 100,
+      "tileset_id": 105,
+      "events": 0,
+      "autotile_cells": 6152,
+      "mean_rgb_difference_including_omitted_flames": 0.10858697916666667,
+      "pixels_within_1": 0.9969666015625,
+      "sha256": "bec784a35e76f68a8932273bc4a9063ff15d18c13a707bc132a541f44a2d7e27"
+    },
+    {
+      "reference": "5305",
+      "map_id": 534,
+      "file": "Data\\Map534.rxdata",
+      "width": 90,
+      "height": 100,
+      "tileset_id": 105,
+      "events": 0,
+      "autotile_cells": 309,
+      "mean_rgb_difference_including_omitted_flames": 0.052784541377314816,
+      "pixels_within_1": 0.9983950737847223,
+      "sha256": "8db50e4f867d97d4fb5612b7db9d46728fc792fc01844944cef853969a311f46"
+    },
+    {
+      "reference": "5310",
+      "map_id": 535,
+      "file": "Data\\Map535.rxdata",
+      "width": 100,
+      "height": 100,
+      "tileset_id": 105,
+      "events": 0,
+      "autotile_cells": 406,
+      "mean_rgb_difference_including_omitted_flames": 0.07734886067708334,
+      "pixels_within_1": 0.9975326171875,
+      "sha256": "4f97aa6743c040bbb89d1290ca4ff354072928063e081e59668132ac8fde74bf"
+    },
+    {
+      "reference": "5311",
+      "map_id": 536,
+      "file": "Data\\Map536.rxdata",
+      "width": 100,
+      "height": 80,
+      "tileset_id": 105,
+      "events": 0,
+      "autotile_cells": 450,
+      "mean_rgb_difference_including_omitted_flames": 0.024973917643229166,
+      "pixels_within_1": 0.999253173828125,
+      "sha256": "e8ab91974fb3a7424c8880f18882db0b1edeb660e7dce64dfe6be19b4a9ebabc"
+    }
+  ],
+  "existing_maps_unchanged": true,
+  "tileset_database_unchanged": true,
+  "mapinfos_backup": "E:\\东方拾梦录2.0\\东方拾梦录2.0\\outputs\\map-restore-20261026\\backup\\MapInfos.rxdata",
+  "existing_map_count": 526
+}

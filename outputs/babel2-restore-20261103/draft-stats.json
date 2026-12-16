@@ -1,0 +1,155 @@
+[
+  {
+    "reference": "7202",
+    "width": 94,
+    "height": 75,
+    "blood_cells": 0,
+    "removed_line_cells": 0,
+    "mean_difference": 1.9195065473552009,
+    "pixels_within_1": 0.7814389406028369
+  },
+  {
+    "reference": "7203",
+    "width": 94,
+    "height": 85,
+    "blood_cells": 0,
+    "removed_line_cells": 0,
+    "mean_difference": 2.3220576827805592,
+    "pixels_within_1": 0.7329889901439299
+  },
+  {
+    "reference": "7204",
+    "width": 85,
+    "height": 80,
+    "blood_cells": 0,
+    "removed_line_cells": 0,
+    "mean_difference": 1.6195943914675246,
+    "pixels_within_1": 0.813805721507353
+  },
+  {
+    "reference": "7205",
+    "width": 80,
+    "height": 80,
+    "blood_cells": 0,
+    "removed_line_cells": 0,
+    "mean_difference": 2.0533740743001303,
+    "pixels_within_1": 0.7654209899902343
+  },
+  {
+    "reference": "7206",
+    "width": 60,
+    "height": 60,
+    "blood_cells": 0,
+    "removed_line_cells": 0,
+    "mean_difference": 4.427778862847222,
+    "pixels_within_1": 0.49991021050347223
+  },
+  {
+    "reference": "7211",
+    "width": 94,
+    "height": 75,
+    "blood_cells": 1236,
+    "removed_line_cells": 0,
+    "mean_difference": 2.4250706449468087,
+    "pixels_within_1": 0.7449177194148936
+  },
+  {
+    "reference": "7212",
+    "width": 94,
+    "height": 85,
+    "blood_cells": 1294,
+    "removed_line_cells": 0,
+    "mean_difference": 2.760423429677722,
+    "pixels_within_1": 0.6981430645729036
+  },
+  {
+    "reference": "7213",
+    "width": 85,
+    "height": 80,
+    "blood_cells": 1640,
+    "removed_line_cells": 0,
+    "mean_difference": 2.5674024394914214,
+    "pixels_within_1": 0.7482960420496324
+  },
+  {
+    "reference": "7214",
+    "width": 80,
+    "height": 80,
+    "blood_cells": 1082,
+    "removed_line_cells": 0,
+    "mean_difference": 2.72361317952474,
+    "pixels_within_1": 0.7179518127441407
+  },
+  {
+    "reference": "7215",
+    "width": 60,
+    "height": 60,
+    "blood_cells": 444,
+    "removed_line_cells": 0,
+    "mean_difference": 4.786818576388889,
+    "pixels_within_1": 0.4768899197048611
+  },
+  {
+    "reference": "7221",
+    "width": 94,
+    "height": 82,
+    "blood_cells": 3362,
+    "removed_line_cells": 0,
+    "mean_difference": 2.965784964687662,
+    "pixels_within_1": 0.6905269890049299
+  },
+  {
+    "reference": "7222",
+    "width": 80,
+    "height": 80,
+    "blood_cells": 2790,
+    "removed_line_cells": 0,
+    "mean_difference": 2.828174591064453,
+    "pixels_within_1": 0.7063612365722656
+  },
+  {
+    "reference": "7223",
+    "width": 85,
+    "height": 80,
+    "blood_cells": 3769,
+    "removed_line_cells": 0,
+    "mean_difference": 2.4777165670955883,
+    "pixels_within_1": 0.7530461569393382
+  },
+  {
+    "reference": "7224",
+    "width": 93,
+    "height": 70,
+    "blood_cells": 2995,
+    "removed_line_cells": 0,
+    "mean_difference": 2.805811571940604,
+    "pixels_within_1": 0.6928034394201229
+  },
+  {
+    "reference": "7252",
+    "width": 80,
+    "height": 80,
+    "blood_cells": 0,
+    "removed_line_cells": 0,
+    "mean_difference": 1.6011539204915364,
+    "pixels_within_1": 0.8187478637695312
+  },
+  {
+    "reference": "7261",
+    "width": 80,
+    "height": 80,
+    "blood_cells": 1737,
+    "removed_line_cells": 0,
+    "mean_difference": 2.60042485555013,
+    "pixels_within_1": 0.74705078125
+  },
+  {
+    "reference": "7271",
+    "width": 80,
+    "height": 80,
+    "blood_cells": 3901,
+    "removed_line_cells": 0,
+    "mean_difference": 1.9923597208658854,
+    "pixels_within_1": 0.7886605834960938
+  }
+]

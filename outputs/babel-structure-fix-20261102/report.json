@@ -1,0 +1,221 @@
+{
+  "checked_maps": 25,
+  "changed_maps": 25,
+  "changed_cells": 2898,
+  "residual_black_tiles_removed": 5,
+  "repeated_floor_combinations_fixed": 39,
+  "complete_tunnels_rebuilt": 13,
+  "water_underlay_cells_fixed": 46,
+  "stairs_verified": 26,
+  "pillars_verified": 78,
+  "protected_files": 1023,
+  "tilesets_unchanged": true,
+  "priorities_unchanged": true,
+  "events_unchanged": true,
+  "map_infos_unchanged": true,
+  "unrelated_maps_unchanged": true,
+  "graphics_added": 0,
+  "maps": [
+    {
+      "map_id": 545,
+      "name": "巴别塔-7002（还原）",
+      "width": 99,
+      "height": 100,
+      "changed_cells": 98,
+      "sha256": "972a6e7f8c94abe7dc5019df2e6cdcf9aaf653a60a93f41b1809ca06531f40e4"
+    },
+    {
+      "map_id": 546,
+      "name": "巴别塔-7003（还原）",
+      "width": 99,
+      "height": 100,
+      "changed_cells": 83,
+      "sha256": "48e5a3458a732db3dfa45e61e9b6d59a02bf5d3b840362f5eb7d1410d60ab581"
+    },
+    {
+      "map_id": 547,
+      "name": "巴别塔-7004（还原）",
+      "width": 99,
+      "height": 100,
+      "changed_cells": 99,
+      "sha256": "1922e1fb85969c65e32f5fe7a6424db38ef882db97109fcdce0c1e4dcd9101ee"
+    },
+    {
+      "map_id": 548,
+      "name": "巴别塔32*25合集",
+      "width": 117,
+      "height": 60,
+      "changed_cells": 228,
+      "sha256": "24f1705dc79677712e090aa0d3f2850225de2a70811d6336945de131ae600bd3"
+    },
+    {
+      "map_id": 554,
+      "name": "巴别塔-7011（还原）",
+      "width": 44,
+      "height": 35,
+      "changed_cells": 39,
+      "sha256": "d84d5f1ab5526f9bdbb36869eaa2d0d00b2e5ced33cc24367b649692cfbe19cc"
+    },
+    {
+      "map_id": 555,
+      "name": "巴别塔-7012（还原）",
+      "width": 99,
+      "height": 87,
+      "changed_cells": 192,
+      "sha256": "0af598675cb1411d3ebc0d62e36ac8e61d69d61577c03a4a647743763cb8e55b"
+    },
+    {
+      "map_id": 556,
+      "name": "巴别塔-7013（还原）",
+      "width": 92,
+      "height": 39,
+      "changed_cells": 210,
+      "sha256": "285970aa26e198897bb78317dad54fd60e519ea9cc4e897f73767355ebc76393"
+    },
+    {
+      "map_id": 557,
+      "name": "巴别塔-7014（还原）",
+      "width": 92,
+      "height": 54,
+      "changed_cells": 207,
+      "sha256": "2b64096a2601061fd8598a9110b4feeaddd292116ed6d6b1517073d85d0cafb1"
+    },
+    {
+      "map_id": 558,
+      "name": "巴别塔-7015（还原）",
+      "width": 92,
+      "height": 80,
+      "changed_cells": 310,
+      "sha256": "39e5fef856db0325d1cc30797e4489cbbeb3c3c8e15673c91be2d7a814b4f5f6"
+    },
+    {
+      "map_id": 559,
+      "name": "巴别塔-7016（还原）",
+      "width": 56,
+      "height": 38,
+      "changed_cells": 95,
+      "sha256": "d27972193591d32466c2f6b185db32e9dc792d3b7e7081cb26aff67f828cfebb"
+    },
+    {
+      "map_id": 560,
+      "name": "巴别塔-7017（还原）",
+      "width": 48,
+      "height": 25,
+      "changed_cells": 68,
+      "sha256": "8e7d2e05931eb82ac2154da0e89c4447c79feeef1b41b85fd4729865a80e27aa"
+    },
+    {
+      "map_id": 561,
+      "name": "巴别塔-7018（还原）",
+      "width": 30,
+      "height": 63,
+      "changed_cells": 111,
+      "sha256": "b686e01214c84b94bfd8e40af7f0ebb11a5e12f71c07b07177eb3354483beec2"
+    },
+    {
+      "map_id": 562,
+      "name": "巴别塔-7019（还原）",
+      "width": 32,
+      "height": 25,
+      "changed_cells": 36,
+      "sha256": "807cc59a8be001bce930b7cab15ba781a675f46d1f11ae5ce70b578d6a41aefd"
+    },
+    {
+      "map_id": 563,
+      "name": "巴别塔-7020（还原）",
+      "width": 26,
+      "height": 19,
+      "changed_cells": 23,
+      "sha256": "acea33ea9a099aec43b057542ff81623b2dc8066b8cb938b1375c16c9d2eab6b"
+    },
+    {
+      "map_id": 564,
+      "name": "巴别塔-7021（还原）",
+      "width": 32,
+      "height": 25,
+      "changed_cells": 37,
+      "sha256": "4929d44a4720ade69acb8d646654b27b1888b70292822feb3af4b2653b5fc24f"
+    },
+    {
+      "map_id": 565,
+      "name": "巴别塔-7022（还原）",
+      "width": 32,
+      "height": 25,
+      "changed_cells": 37,
+      "sha256": "3dd1359b1db626ad31b017cf228c0cec30dccfc84ae082d02e9fd309002799e8"
+    },
+    {
+      "map_id": 566,
+      "name": "巴别塔-7023（还原）",
+      "width": 32,
+      "height": 26,
+      "changed_cells": 39,
+      "sha256": "8dd2f1b12fb7ea9eb5c8c906ae76c318fb26ffe7c468c39b7e60fb704080dbd4"
+    },
+    {
+      "map_id": 567,
+      "name": "巴别塔-7024（还原）",
+      "width": 32,
+      "height": 25,
+      "changed_cells": 52,
+      "sha256": "c731cbd5e897cacd8478d9caaeab71657b9607f01d4b3b1ce5ac8b433bf41ced"
+    },
+    {
+      "map_id": 568,
+      "name": "巴别塔-7051（还原）",
+      "width": 68,
+      "height": 73,
+      "changed_cells": 155,
+      "sha256": "30b2b65f07a4bd09364417c5ef1eb5767351dbe366a2fda04f119a9acce56678"
+    },
+    {
+      "map_id": 569,
+      "name": "巴别塔-7052（还原）",
+      "width": 68,
+      "height": 73,
+      "changed_cells": 158,
+      "sha256": "009b9ceee7eb08dd3bca18c31702964dc6b637e980e77fa773a983d7efc934ad"
+    },
+    {
+      "map_id": 570,
+      "name": "巴别塔-7053（还原）",
+      "width": 68,
+      "height": 73,
+      "changed_cells": 151,
+      "sha256": "9d7a747e9ed51cfecc7cbd5a38f898be2c8783f4ec1338aeecbbde3b89a71ac9"
+    },
+    {
+      "map_id": 571,
+      "name": "巴别塔-7054（还原）",
+      "width": 94,
+      "height": 63,
+      "changed_cells": 250,
+      "sha256": "abdb597ac522bcc1214372f2eba02bd5185d4ad5d1f21269bbff5234e32d2ed7"
+    },
+    {
+      "map_id": 572,
+      "name": "巴别塔-7055（还原）",
+      "width": 72,
+      "height": 26,
+      "changed_cells": 79,
+      "sha256": "ab3a5a9d894f9d83aa5fc9964d2816400646ed23c107a630b61e64124564ddbc"
+    },
+    {
+      "map_id": 573,
+      "name": "巴别塔-7056（还原）",
+      "width": 70,
+      "height": 38,
+      "changed_cells": 61,
+      "sha256": "efa61b0bd5705fd59c5bfd22f71a91f5bfa3cf96976d1592a1e16ab63c90e9a5"
+    },
+    {
+      "map_id": 574,
+      "name": "巴别塔-7057（还原）",
+      "width": 52,
+      "height": 54,
+      "changed_cells": 80,
+      "sha256": "0372c1aaf44d3c0a0a6e42f71b588d228d1566d848fdc6d166630b42d209f088"
+    }
+  ],
+  "note": "结构优先，光影最低：使用现有112号图块修复斜岸、地面和通道，不改图块集及优先度；未在游戏内实测。"
+}

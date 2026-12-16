@@ -1,0 +1,273 @@
+000 ★补丁系统
+001 地图输出！！
+002 Game_Temp
+003 Game_System
+004 Game_Switches
+005 Game_Variables
+006 Game_SelfSwitches
+007 Game_Screen
+008 Game_Picture
+009 ·Game_Battler 1
+010 Game_Battler 2
+011 ※Game_Battler 3
+012 Game_BattleAction
+013 ※Game_Actor 横版战斗
+014 Game_Enemy
+015 敌人等级设定
+016 Game_Actors
+017 ·Game_Party
+018 Game_Troop
+019 Game_Map
+020 Game_CommonEvent
+021 Game_Character 1
+022 Game_Character 2
+023 Game_Character 3
+024 Game_Event
+025 ·Game_Player
+026 Sprite_Character
+027 ·Sprite_Battler
+028 Sprite_Picture
+029 Sprite_Timer
+030 ·Spriteset_Map
+031 Spriteset_Battle
+032 Window_Base
+033 Window_Selectable
+034 Window_Command
+035 Window_Help
+036 Window_Gold
+037 Window_PlayTime
+038 Window_Steps
+039 Window_MenuStatus
+040 Window_Item
+041 Window_Skill
+042 Window_SkillStatus
+043 BG_sprite(ds)
+044 ·Window_Target
+045 Window_Target
+046 Window_EquipLeft
+047 ★Window_EquipRight
+048 Window_EquipItem
+049 Window_Status
+050 Window_SaveFile
+051 ·Window_ShopCommand
+052 Window_ShopBuy
+053 Window_ShopSell
+054 Window_ShopNumber
+055 Window_ShopStatus
+056 Window_NameEdit
+057 Window_NameInput
+058 Window_InputNumber
+059 Window_Message
+060 Window_Message
+061 Window_PartyCommand
+062 Window_BattleStatus
+063 ·Window_BattleResult
+064 Window_DebugLeft
+065 Window_DebugRight
+066 Arrow_Base
+067 Arrow_Enemy
+068 Arrow_Actor
+069 Interpreter 1
+070 Interpreter 2
+071 Interpreter 3
+072 Interpreter 4
+073 Interpreter 5
+074 Interpreter 6
+075 Interpreter 7
+076 Scene_Title
+077 Scene_EventMenu
+078 ·Scene_Map
+079 Scene_Menu
+080 Scene_Item
+081 Scene_Skill
+082 Scene_Equip
+083 Scene_Status
+084 Scene_File
+085 Scene_Save
+086 Scene_Load
+087 Scene_End
+088 Scene_Battle 1
+089 Scene_Battle 2
+090 Scene_Battle 3
+091 Scene_Battle 4
+092 Scene_Shop
+093 Scene_Name
+094 Scene_Gameover
+095 Scene_Debug
+096 ===技能备份===
+097 RTAB戰鬥系統
+098 暴击率★
+099 |-RTAB-技能详细
+100 |-RTAB-技能显示
+101 |-自动选择上次目标(废）
+102 |-敌人属性雷达图
+103 |-自动选择上次目标
+104 |-几率免伤damage_effect
+105 -RTAB特技连携 Ver 1.02
+106 |-RTAB特技吟唱 Ver 1.00
+107 RTAB特技学习 Ver 1.00
+108 RTAB连击数-显示部分
+109 RTAB连击数-计算部分
+110 |-RTAB 横纵版+隐藏恢复战斗图
+111 友军
+112 |-RTAB 公共事件+装备特殊效果
+113 |-RTAB 取得行动属性
+114 |-RTAB连击+连击数威力
+115 |-鏈接顯示同步傷害
+116 XRXS.付加属性名称判定
+117 〓XRXS.装备属性取得机构
+118 XRXS.属性修正计数限制
+119 |-RTAB战斗特效 Ver 1.03
+120 |---追加对象范围（敌方）
+121 |---追加对象范围（角色）
+122 〓RTAB特殊状态[自动复活]〓
+123 |-RTAB特殊状态[魔法反射]
+124 |-RTAB 伤害/技能/状态触发公共事件
+125 |-RTAB module talent 
+126 tubiao
+127 |-灵魂链接显示同步伤害
+128 RTAB版血槽
+129 RTAB总伤害显示
+130 |-战斗场面修正
+131 战斗血条描画
+132 
+133 |-★技能状态特殊效果
+134 |-★状态特殊效果
+135 状态(固有状态)
+136 |-技能附加选项
+137 |-技能习得管理
+138 |-RTAB 嘲讽效果
+139 
+140 ※Game_Actor 横版战斗
+141 |-RTAB技能消耗物品和状态
+142 
+143 ★RTAB统一CP
+144 |-RTAB 反击、格挡、致伤效果
+145 |-状态触发行动
+146 强制行动
+147 
+148 ★漂浮
+149 ★RTAB 角色死亡后更换战斗图
+150 |-面具设定
+151 |-式神设定
+152 战斗背景暗化 Ver.1.11
+153 |-RTAB 固定范围技能提示
+154 |-RTAB-攻击跳转详细
+155 |-RTAB战斗待机击退
+156 ★动画处理+动画预载●●●
+157 Orin_Corpse_Control
+158 
+159 ★物品分类
+160 =========对话加强==========
+161 ★物品合成
+162 敌人血条
+163 ★事件附加方法
+164 ★事件视野系统
+165 ★力量魔力转换
+166 截图存取档
+167 ·武器自动状态
+168 新渐变方法
+169 〓〓〓〓字体变小〓〓〓〓
+170 文字投影
+171 =======地图系统==========
+172 诹访宫点灯LightPuzzle
+173 ·天气系统
+174 商店好感度
+175 备份
+176 ★字体颜色设定
+177 装备带技能
+178 |-游戏记录
+179 ★读取外部脚本
+180 ★UTF8转换
+181 
+182 |-提示加点
+183 ★环形菜单
+184 
+185 ★全键盘
+186 公共事件连击
+187 
+188 ★真实商店
+189 ★代币商店
+190 ★价格变动
+191 Window_ShopCommand 扩展
+192 
+193 ★装备词缀
+194 ★装备完全显示
+195 ★装备分解系统
+196 装备得失
+197 Scene_Equip_AffixHint
+198 
+199 |-状态动画图
+200 成就
+201 华丽镜头移动脚本
+202 MOG_Time_Meter
+203 指令图标化（codex)
+204 |-敌人的状态描绘
+205 ★每帧处理
+206 ★变量显示
+207 GIFSprite
+208 帧率修正
+209 FPS
+210 
+211 远景的操作
+212 ★双远景功能_Map
+213 ☆双远景附加
+214 ★LightEffect
+215 ·近大远小
+216 ■ 隐藏房间黑块
+217 切换地图记忆位置
+218 
+219 ☆老虎机
+220 ★盗窃系统
+221 移植MV自寻路
+222 升级加点
+223 ★怪物图鉴
+224 真·☆任务系统
+225 
+226 |-阵法系统
+227 |-阵法扩展
+228 Scene_MaruNews
+229 ★ライン描画
+230 |-状态详细描画●●●●
+231 |-人物详细信息
+232 分辨率突破
+233 |-敌人生命百分比
+234 |-显示自己血条
+235 ★词汇库设定
+236 |-词汇库实现
+237 Base
+238 Sushi
+239 
+240 |-天赋系统
+241 |-天赋立绘选人
+242 ★天赋系统
+243 |-魔理沙天赋定义
+244 ★天赋实现·魔理沙
+245 |-开放宇宙·镭射数据库修正
+246 |-魔理沙行动与彗星连动
+247 |-天赋学习与方案确认
+248 |-爱丽丝天赋定义
+249 ★天赋实现·爱丽丝
+250 |-爱丽丝暴击、血线与行动
+251 
+252 战后完全恢复？
+253 Battle_Item_Window
+254 |-窗口无箭头+场景背景图
+255 Scene_Setting
+256 透明菜单
+257 溜冰
+258 原神体力条
+259 跟随系统
+260 SaveLoad_Ornate_UI
+261 弹幕系统
+262 |-弹幕系统自机判定
+263 Scene_Title_LostRecord
+264 Scene_MapName_Display
+265 XuanYuan_BattleTransition
+266 Menu_Display_Layers
+267 Private_Game_Font
+268 Battle_Target_Performance
+269 Enemy_Target_Marker
+270 
+271 |-环形菜单·返回层级
+272 Main

@@ -70,3 +70,48 @@ class Scene_Battle
     end
   end
 end
+
+# Enemy selection camera follow.
+class Scene_Battle
+  alias enemy_select_camera_original_start start_enemy_select
+  alias enemy_select_camera_original_update update_phase3_enemy_select
+  alias enemy_select_camera_original_end end_enemy_select
+
+  def enemy_select_camera_follow
+    return unless @spriteset && @enemy_arrow && !@enemy_arrow.disposed?
+    return if @arrows_set || !@active_actor
+    return if @active_actor.current_action.scope_force == 3
+    target = @enemy_arrow.enemy
+    return unless target.is_a?(Game_Enemy) && target.exist?
+    return if @enemy_select_camera_target.equal?(target)
+    @enemy_select_camera_target = target
+    @camera = "select"
+    zoom = 1.0 / target.zoom
+    @spriteset.screen_target(target.attack_x(zoom) * 0.75,
+                             target.attack_y(zoom) * 0.75, zoom)
+  end
+
+  def start_enemy_select
+    @enemy_select_camera_target = nil
+    enemy_select_camera_original_start
+    enemy_select_camera_follow
+  end
+
+  def update_phase3_enemy_select
+    enemy_select_camera_original_update
+    enemy_select_camera_follow
+  end
+
+  def end_enemy_select
+    enemy_select_camera_original_end
+    @enemy_select_camera_target = nil
+    return unless @spriteset && @camera == "select"
+    if Input.trigger?(Input::B) && @active_actor && @active_actor.inputable?
+      @camera = "command"
+      command_actor_camera(@active_actor)
+    else
+      @camera = nil
+      @spriteset.screen_target(0, 0, 1.0)
+    end
+  end
+end

@@ -1,0 +1,30 @@
+[
+  {
+    "reference": 5501,
+    "map_id": 608,
+    "width": 100,
+    "height": 100,
+    "omitted_references": 819
+  },
+  {
+    "reference": 5502,
+    "map_id": 609,
+    "width": 100,
+    "height": 100,
+    "omitted_references": 247
+  },
+  {
+    "reference": 5510,
+    "map_id": 610,
+    "width": 80,
+    "height": 80,
+    "omitted_references": 0
+  },
+  {
+    "reference": 5515,
+    "map_id": 611,
+    "width": 80,
+    "height": 80,
+    "omitted_references": 14
+  }
+]

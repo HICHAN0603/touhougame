@@ -1,0 +1,3 @@
+Changed slots: 78, 258
+All other 271 slots unchanged.
+31 existing save files unchanged.

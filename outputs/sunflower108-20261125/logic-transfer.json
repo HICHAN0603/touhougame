@@ -1,0 +1,17 @@
+{
+  "passages_changed": 38,
+  "priorities_changed": 63,
+  "map_tiles_remapped": {
+    "608": 975,
+    "609": 921,
+    "610": 782,
+    "611": 830
+  },
+  "ambiguous_live_tiles_retained": {
+    "608": 18,
+    "609": 0,
+    "610": 1,
+    "611": 0
+  },
+  "same_image_groups": 100
+}

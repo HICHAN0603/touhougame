@@ -1,0 +1,79 @@
+{
+  "characters": 15,
+  "items": 105,
+  "uniqueNames": true,
+  "attackIncreasing": true,
+  "terminalStatsEqualExisting": true,
+  "animationsInherited": true,
+  "counts": [
+    [
+      "雾雨魔理沙",
+      10
+    ],
+    [
+      "爱丽丝·玛格特罗伊德",
+      10
+    ],
+    [
+      "芙兰朵露·斯卡雷特",
+      9
+    ],
+    [
+      "帕秋莉·诺蕾姬",
+      9
+    ],
+    [
+      "魂魄妖梦",
+      9
+    ],
+    [
+      "铃仙·优华昙院·因幡",
+      7
+    ],
+    [
+      "射命丸文",
+      7
+    ],
+    [
+      "小野塚小町",
+      5
+    ],
+    [
+      "博丽灵梦",
+      6
+    ],
+    [
+      "古明地恋",
+      6
+    ],
+    [
+      "十六夜咲夜",
+      6
+    ],
+    [
+      "红美铃",
+      6
+    ],
+    [
+      "河城荷取",
+      5
+    ],
+    [
+      "永江衣玖",
+      5
+    ],
+    [
+      "藤原妹红",
+      5
+    ]
+  ],
+  "databaseUnchanged": {
+    "Actors": true,
+    "Classes": true,
+    "Weapons": true,
+    "Armors": true,
+    "Scripts": true,
+    "System": true,
+    "States": true
+  }
+}

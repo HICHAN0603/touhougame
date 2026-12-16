@@ -1,0 +1,198 @@
+[
+  {
+    "reference": "7202",
+    "map_id": 575,
+    "x": 47,
+    "y": 37,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "reference": "7203",
+    "map_id": 576,
+    "x": 47,
+    "y": 43,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "reference": "7204",
+    "map_id": 577,
+    "x": 44,
+    "y": 40,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      8
+    ]
+  },
+  {
+    "reference": "7205",
+    "map_id": 578,
+    "x": 38,
+    "y": 40,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      8
+    ]
+  },
+  {
+    "reference": "7206",
+    "map_id": 579,
+    "x": 30,
+    "y": 30,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "reference": "7211",
+    "map_id": 580,
+    "x": 47,
+    "y": 37,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "reference": "7212",
+    "map_id": 581,
+    "x": 39,
+    "y": 42,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      8
+    ]
+  },
+  {
+    "reference": "7213",
+    "map_id": 582,
+    "x": 44,
+    "y": 40,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      6,
+      8
+    ]
+  },
+  {
+    "reference": "7214",
+    "map_id": 583,
+    "x": 45,
+    "y": 40,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      6,
+      8
+    ]
+  },
+  {
+    "reference": "7215",
+    "map_id": 584,
+    "x": 36,
+    "y": 30,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      6,
+      8
+    ]
+  },
+  {
+    "reference": "7221",
+    "map_id": 585,
+    "x": 51,
+    "y": 36,
+    "blood_direction": null,
+    "ground_directions": [
+      6,
+      8
+    ]
+  },
+  {
+    "reference": "7222",
+    "map_id": 586,
+    "x": 45,
+    "y": 40,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      6,
+      8
+    ]
+  },
+  {
+    "reference": "7223",
+    "map_id": 587,
+    "x": 34,
+    "y": 40,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      4
+    ]
+  },
+  {
+    "reference": "7224",
+    "map_id": 588,
+    "x": 46,
+    "y": 55,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "reference": "7252",
+    "map_id": 589,
+    "x": 42,
+    "y": 43,
+    "blood_direction": null,
+    "ground_directions": [
+      2,
+      6
+    ]
+  },
+  {
+    "reference": "7261",
+    "map_id": 590,
+    "x": 38,
+    "y": 45,
+    "blood_direction": null,
+    "ground_directions": [
+      2
+    ]
+  },
+  {
+    "reference": "7271",
+    "map_id": 591,
+    "x": 17,
+    "y": 36,
+    "blood_direction": 4,
+    "ground_directions": [
+      6,
+      8
+    ]
+  }
+]

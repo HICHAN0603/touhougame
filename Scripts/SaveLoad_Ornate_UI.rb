@@ -1,7 +1,7 @@
-# RPG Maker XP / RGSS1. This source is packed into Data/Scripts.rxdata slot 246.
-# The ornamental art and fixed UI labels are PNG sprites in Graphics/Pictures.
+# RPG Maker XP / RGSS1. Packed as SaveLoad_Ornate_UI in Data/Scripts.rxdata.
+# The shared background lives in Windowskins; fixed labels reuse the original Pictures.
 module SaveLoadOrnate
-  SLOT_COUNT = 20
+  SLOT_COUNT = 50
   SLOT_WIDTH = 212
   SLOT_HEIGHT = 352
 
@@ -16,7 +16,7 @@ end
 
 class Window_SaveSlots < Window_Selectable
   def initialize
-    super(10, 72, SaveLoadOrnate::SLOT_WIDTH, SaveLoadOrnate::SLOT_HEIGHT)
+    super(-2, 104, SaveLoadOrnate::SLOT_WIDTH, SaveLoadOrnate::SLOT_HEIGHT)
     @item_max = SaveLoadOrnate::SLOT_COUNT
     @column_max = 1
     self.contents = Bitmap.new(width - 32, @item_max * 32)
@@ -66,14 +66,25 @@ end
 class Window_SaveDetails < Window_Base
   attr_reader :index
 
+  PREVIEW_X = 221
+  PREVIEW_Y = 29
+  PREVIEW_WIDTH = 400
+  PREVIEW_HEIGHT = 300
+
   def initialize(index)
-    super(230, 69, 400, 392)
+    super(204, 12, 432, 464)
     self.contents = Bitmap.new(width - 32, height - 32)
     self.opacity = 0
     self.back_opacity = 0
     self.z = 1010
     @preview = Sprite.new
     @preview.z = 1012
+    @walkers = Array.new(4) do
+      sprite = Sprite.new
+      sprite.z = 1013
+      sprite.visible = false
+      sprite
+    end
     @index = index
     refresh
   end
@@ -93,46 +104,78 @@ class Window_SaveDetails < Window_Base
   def refresh
     self.contents.clear
     clear_preview
+    @walkers.each {|sprite| sprite.visible = false; sprite.bitmap = nil}
+    @ticks = 0
     path = SaveLoadOrnate.filename(@index)
     unless FileTest.exist?(path)
       draw_preview_message("此槽位尚未存档")
       return
     end
 
+    characters = []
     begin
-      stamp = File.mtime(path)
-      frame_count = nil
-      map_id = nil
       File.open(path, "rb") do |file|
-        Marshal.load(file)                     # Character header.
-        frame_count = Marshal.load(file)
-        8.times { Marshal.load(file) }         # Game state before Game_Map.
-        map_id = Marshal.load(file).map_id
+        # The first object already records the saved party in formation order.
+        # Both the two-field XP header and the extended five-field header work.
+        characters = Marshal.load(file)
+        draw_metadata(file.mtime, Marshal.load(file))
       end
-      draw_metadata(stamp, frame_count, map_id)
     rescue StandardError
       self.contents.font.size = 18
-      self.contents.font.color = Color.new(226, 197, 154)
-      self.contents.draw_text(18, 259, 330, 32, "存档信息暂不可用", 1)
+      self.contents.draw_text(0, 374, 400, 32, "存档信息暂不可用", 1)
     end
     draw_preview(path)
+    show_walkers(characters) if characters.is_a?(Array)
   end
 
-  def draw_metadata(stamp, frame_count, map_id)
-    infos = $data_mapinfos
-    infos = load_data("Data/MapInfos.rxdata") if infos.nil?
-    map_info = infos[map_id] if infos
-    map_name = map_info ? map_info.name : "未知地点"
-    total_seconds = frame_count / Graphics.frame_rate
-    hours = total_seconds / 3600
-    minutes = total_seconds / 60 % 60
-    seconds = total_seconds % 60
-    duration = sprintf("%02d:%02d:%02d", hours, minutes, seconds)
+  def draw_metadata(stamp, frame_count)
+    seconds = frame_count / Graphics.frame_rate
+    duration = sprintf("%02d:%02d:%02d", seconds/3600, seconds/60%60, seconds%60)
+    # Reuse the save-time and play-time rows at native resolution.
+    labels = SaveLoadOrnate.picture("Labels")
     self.contents.font.size = 19
     self.contents.font.color = Color.new(232, 231, 216)
-    self.contents.draw_text(126, 245, 232, 32, map_name)
-    self.contents.draw_text(126, 287, 232, 32, stamp.strftime("%Y/%m/%d %H:%M"))
-    self.contents.draw_text(126, 329, 232, 32, duration)
+    [stamp.strftime("%Y/%m/%d %H:%M"), duration].each_with_index do |value,i|
+      y = 353 + i*37
+      self.contents.blt(20, y, labels, Rect.new(8, 47+i*42, 100, 32))
+      self.contents.draw_text(141, y, 237, 32, value)
+    end
+  end
+
+  def show_walkers(characters)
+    characters[0,4].each_with_index do |entry,i|
+      next unless entry.is_a?(Array) && entry[0].is_a?(String) && entry[0] != ""
+      begin
+        bitmap = RPG::Cache.character(entry[0],entry[1].to_i)
+      rescue StandardError
+        next   # A removed character graphic must not hide the rest of the party.
+      end
+      sprite = @walkers[i]
+      w,h = bitmap.width/4,bitmap.height/4
+      next if w == 0 || h == 0
+      sprite.bitmap = bitmap
+      scale = [1.0, 60.0/w, 64.0/h].min
+      sprite.zoom_x = sprite.zoom_y = scale
+      sprite.x = PREVIEW_X + (i%2 == 0 ? 4 : PREVIEW_WIDTH-4-(w*scale).round)
+      sprite.y = PREVIEW_Y + (i<2 ? 4 : PREVIEW_HEIGHT-4-(h*scale).round)
+      sprite.src_rect.set(rand(4)*w,rand(4)*h,w,h)
+      sprite.visible = true
+    end
+  end
+
+  def update
+    super
+    @ticks += 1
+    return unless @ticks % 8 == 0
+    @walkers.each_with_index do |sprite,i|
+      next unless sprite.visible
+      rect = sprite.src_rect
+      w,h = rect.width,rect.height
+      row = rect.y/h
+      # Each member takes several steps before choosing a new direction.
+      row = (row + 1 + rand(3)) % 4 if (@ticks/8 + i*3) % 12 == 0
+      rect.set((rect.x/w+1)%4*w,row*h,w,h)
+    end
   end
 
   def draw_preview(path)
@@ -143,13 +186,13 @@ class Window_SaveDetails < Window_Base
     end
     begin
       @preview.bitmap = Bitmap.new(shot_path)
-      scale = [336.0 / @preview.bitmap.width, 198.0 / @preview.bitmap.height].min
+      scale = [PREVIEW_WIDTH.to_f / @preview.bitmap.width, PREVIEW_HEIGHT.to_f / @preview.bitmap.height].min
       image_width = (@preview.bitmap.width * scale).to_i
       image_height = (@preview.bitmap.height * scale).to_i
       @preview.zoom_x = scale
       @preview.zoom_y = scale
-      @preview.x = 260 + (336 - image_width) / 2
-      @preview.y = 92 + (198 - image_height) / 2
+      @preview.x = PREVIEW_X + (PREVIEW_WIDTH - image_width) / 2
+      @preview.y = PREVIEW_Y + (PREVIEW_HEIGHT - image_height) / 2
       @preview.visible = true
     rescue StandardError
       clear_preview
@@ -160,11 +203,12 @@ class Window_SaveDetails < Window_Base
   def draw_preview_message(message)
     self.contents.font.size = 20
     self.contents.font.color = Color.new(180, 190, 188)
-    self.contents.draw_text(19, 95, 330, 32, message, 1)
+    self.contents.draw_text(0, 134, 400, 32, message, 1)
   end
 
   def dispose
     clear_preview
+    @walkers.each {|sprite| sprite.dispose}
     @preview.dispose
     super
   end
@@ -172,29 +216,41 @@ end
 
 module SaveLoadOrnateScene
   def run_save_load_ui(load_mode)
+    # Use the menu-entry snapshot when available; title loading has its own backdrop.
+    @scene_backdrop = Sprite.new
+    @scene_backdrop.z = 999
+    if load_mode && !@from_menu
+      @scene_backdrop.bitmap = RPG::Cache.title("LostRecord/background")
+    elsif Screen.instance_variable_get(:@shot_ready) && FileTest.exist?(BBS_66RPG_DIR+"shot.jpg")
+      begin
+        @map_snapshot = Bitmap.new(BBS_66RPG_DIR+"shot.jpg")
+        @scene_backdrop.bitmap = @map_snapshot
+      rescue StandardError
+        @scene_backdrop.bitmap = nil
+      end
+    end
+    if @scene_backdrop.bitmap
+      @scene_backdrop.zoom_x = 640.0 / @scene_backdrop.bitmap.width
+      @scene_backdrop.zoom_y = 480.0 / @scene_backdrop.bitmap.height
+    end
     @background_sprite = Sprite.new
-    @background_sprite.bitmap = SaveLoadOrnate.picture("Frame")
+    @background_sprite.bitmap = RPG::Cache.windowskin("saveLoadBackground")
     @background_sprite.z = 1000
     @title_sprite = Sprite.new
     @title_sprite.bitmap = SaveLoadOrnate.picture("Titles")
     @title_sprite.src_rect.set(0, load_mode ? 48 : 0, 180, 48)
-    @title_sprite.x = 232
-    @title_sprite.y = 4
+    @title_sprite.x = 26
+    @title_sprite.y = 17
     @title_sprite.z = 1020
     @count_sprite = Sprite.new
     @count_sprite.bitmap = SaveLoadOrnate.picture("Counts")
-    @count_sprite.x = 447
-    @count_sprite.y = 11
+    @count_sprite.x = 54
+    @count_sprite.y = 78
     @count_sprite.z = 1020
-    @labels_sprite = Sprite.new
-    @labels_sprite.bitmap = SaveLoadOrnate.picture("Labels")
-    @labels_sprite.x = 244
-    @labels_sprite.y = 323
-    @labels_sprite.z = 1020
     @shade_sprite = Sprite.new
     @shade_sprite.bitmap = SaveLoadOrnate.picture("ListShade")
-    @shade_sprite.x = 26
-    @shade_sprite.y = 84
+    @shade_sprite.x = 13
+    @shade_sprite.y = 116
     @shade_sprite.z = 1005
     @command_window = Window_SaveSlots.new
     initial_index = $game_temp.last_file_index
@@ -208,6 +264,7 @@ module SaveLoadOrnateScene
       Graphics.update
       Input.update
       update
+      @content_window.update
       update_slot_count
       break if $scene != self
     end
@@ -215,9 +272,10 @@ module SaveLoadOrnateScene
   ensure
     @command_window.dispose if @command_window && !@command_window.disposed?
     @content_window.dispose if @content_window && !@content_window.disposed?
-    [@shade_sprite, @labels_sprite, @count_sprite, @title_sprite, @background_sprite].each do |sprite|
+    [@shade_sprite, @count_sprite, @title_sprite, @background_sprite, @scene_backdrop].each do |sprite|
       sprite.dispose if sprite && !sprite.disposed?
     end
+    @map_snapshot.dispose if @map_snapshot && !@map_snapshot.disposed?
   end
 
   def update_slot_count

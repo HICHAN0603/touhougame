@@ -1,0 +1,1 @@
+PASS: full game scripts, preview and equip; dex 32 -> 36

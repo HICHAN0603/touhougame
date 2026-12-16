@@ -1,0 +1,46 @@
+[
+  {
+    "reference": 5501,
+    "project_map": 608,
+    "width": 84,
+    "height": 80,
+    "source_offset_x": 7,
+    "source_offset_y": 8,
+    "xp_all_blocked": 3070,
+    "source_height0_field4_15": 702,
+    "source_any_map_marker": 21
+  },
+  {
+    "reference": 5502,
+    "project_map": 609,
+    "width": 100,
+    "height": 51,
+    "source_offset_x": 0,
+    "source_offset_y": 19,
+    "xp_all_blocked": 2482,
+    "source_height0_field4_15": 478,
+    "source_any_map_marker": 17
+  },
+  {
+    "reference": 5510,
+    "project_map": 610,
+    "width": 74,
+    "height": 50,
+    "source_offset_x": 5,
+    "source_offset_y": 20,
+    "xp_all_blocked": 1854,
+    "source_height0_field4_15": 356,
+    "source_any_map_marker": 18
+  },
+  {
+    "reference": 5515,
+    "project_map": 611,
+    "width": 60,
+    "height": 68,
+    "source_offset_x": 12,
+    "source_offset_y": 8,
+    "xp_all_blocked": 1931,
+    "source_height0_field4_15": 252,
+    "source_any_map_marker": 11
+  }
+]

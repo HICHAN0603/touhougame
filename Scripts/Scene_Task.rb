@@ -7,7 +7,7 @@
 #==============================================================================
 module TaskJournal
   VERSION = 3
-  BACKGROUND = "Scene_Task_v2"
+  BACKGROUND = "taskJournalBackground"
   CATEGORIES = [:main, :side, :special]
   LABELS = {:main => "主线", :side => "支线", :special => "特殊"}
   MARKS = {:main => ["○", "●"], :side => ["△", "▲"], :special => ["☆", "★"]}
@@ -1278,7 +1278,11 @@ class Scene_Task
     @overlay = Sprite.new
     @overlay.z = TouhouMenuLayers::TASK_BASE + 103
     @overlay.bitmap = Bitmap.new(640,480)
-    @detail_viewport = Viewport.new(248,145,364,252)
+    @footer = Sprite.new
+    @footer.z = @overlay.z
+    @footer.y = 419
+    @footer.bitmap = Bitmap.new(640,42)
+    @detail_viewport = Viewport.new(231,165,376,234)
     @detail_viewport.z = TouhouMenuLayers::TASK_BASE + 104
     @detail = Sprite.new(@detail_viewport)
   end
@@ -1299,16 +1303,14 @@ class Scene_Task
     @selected_id = @ids[@selection[@category_index]]
     b = @overlay.bitmap
     b.clear
-    b.fill_rect(56,87,152,310,Color.new(0,0,0,90))
-    b.fill_rect(246,70,370,329,Color.new(0,0,0,105))
-    TaskJournal::CATEGORIES.each_with_index do |kind, i|
-      count = $game_party.current_tasks.select { |id| $game_party.tasks_info[id].category == kind }.size
-      color = i == @category_index ? 6 : 7
-      label = TaskJournal::MARKS[kind][0] + TaskJournal::LABELS[kind] + "任务  #{count}"
-      text(b,i*213+18,17,177,28,label,21,color,1)
-      b.fill_rect(i*213+48,48,117,2,TaskJournal.color(6,210)) if i == @category_index
+    title = RPG::Cache.windowskin("taskJournalTitle")
+    b.blt(29,31,title,title.rect)
+    TaskJournal::CATEGORIES.each_with_index do |kind,i|
+      x = 192 + i*113
+      selected = i == @category_index
+      text(b,x,35,101,31,TaskJournal::LABELS[kind],22,selected ? 0 : 7,1)
+      b.fill_rect(x+24,69,53,2,TaskJournal.color(4)) if selected
     end
-    text(b,62,72,145,24,"任务记录",18,9,1)
     if @ids.empty?
       text(b,62,179,145,28,"暂无任务",18,7,1)
       text(b,263,205,330,30,"尚未获得#{TaskJournal::LABELS[category]}任务",20,7,1)
@@ -1318,38 +1320,67 @@ class Scene_Task
       top = [top, [@ids.size-7,0].max].min
       @ids[top,7].each_with_index do |id, i|
         task = $game_party.tasks_info[id]
-        y = 106+i*40
+        y = 111+i*40
         if id == @selected_id
-          b.fill_rect(61,y,147,37,Color.new(103,137,157,68))
-          b.fill_rect(61,y,2,37,TaskJournal.color(6))
+          cursor = RPG::Cache.windowskin("formationSelection")
+          b.stretch_blt(Rect.new(24,y,174,31),cursor,cursor.rect)
         end
         color = task.status == :active ? 0 : 8
-        text(b,68,y,137,23,task.mark+task.title,16,color)
-        text(b,70,y+20,135,17,task.status_label,12,color)
+        text(b,30,y,22,31,task.mark,16,color)
+        text(b,51,y,145,31,task.title,18,color)
       end
       task = $game_party.tasks_info[@selected_id]
-      text(b,255,78,347,31,task.mark+task.title,23,0)
+      text(b,230,100,375,34,task.title,25,0)
       subtitle = [task.chapter,TaskJournal::LABELS[task.category],task.status_label].reject{|s|s==""}.join("  ·  ")
-      text(b,255,111,347,25,subtitle,16,9)
+      text(b,231,135,374,24,subtitle,16,7)
       $game_party.latest_task = @selected_id
     end
     if @detail.bitmap
       @detail.bitmap.dispose
       @detail.bitmap = nil
     end
-    @detail.bitmap = TaskText.render($game_party.tasks_info[@selected_id].briefing,356) if @selected_id
+    @detail.bitmap = render_briefing($game_party.tasks_info[@selected_id].briefing) if @selected_id
     @scroll = 0
     @detail.oy = 0
     draw_footer
   end
 
+  # Reorder only the standard two-section briefing at display time.
+  # Custom journal entries continue through the original rich-text renderer.
+  def render_briefing(briefing)
+    width = 372
+    match = /\A\\c\[9\]剧情说明\\c\[0\]\r?\n(.*?)\r?\n\r?\n\\c\[6\](当前目标|完成报告)\\c\[0\]\r?\n(.*)\z/m.match(briefing)
+    return TaskText.render(briefing,width) unless match
+    story, heading, objective = match.captures
+    first = heading == "当前目标" ? "taskJournalObjective" : "taskJournalReport"
+    blocks = []
+    begin
+      [[first,objective],["taskJournalStory",story]].each do |skin,body|
+        blocks << [RPG::Cache.windowskin(skin),TaskText.render(body,width)]
+      end
+      height = blocks.inject(0){|sum,pair| sum + pair[0].height + 4 + pair[1].height}
+      result = Bitmap.new(width+4,height+12)
+      y = 0
+      blocks.each do |badge,body|
+        result.blt(0,y,badge,badge.rect)
+        y += badge.height+4
+        result.blt(0,y,body,body.rect)
+        y += body.height+12
+      end
+      return result
+    ensure
+      blocks.each {|pair| pair[1].dispose}
+    end
+  end
+
   def draw_footer
-    b = @overlay.bitmap
-    b.fill_rect(45,428,552,38,Color.new(0,0,0,205))
-    hint = @detail_mode ? "↑↓阅读正文   确认／取消返回列表" : "←→切换分类   ↑↓选择   确认阅读   取消返回"
-    text(b,50,429,540,24,hint,16,0,1)
-    position = @ids.empty? ? "0 / 0" : "#{@selection[@category_index]+1} / #{@ids.size}"
-    text(b,50,451,540,20,"#{position}    完成记录将保留在日志中",13,7,1)
+    b = @footer.bitmap
+    b.clear
+    hint = @detail_mode ? "↑↓ 阅读正文    确认／取消 返回列表" : "←→ 切换分类    ↑↓ 选择    确认 阅读    取消 返回"
+    text(b,28,5,584,30,hint,16,0,1)
+    if @detail.bitmap && @scroll + @detail_viewport.rect.height < @detail.bitmap.height
+      text(b,582,5,28,30,"▼",14,4,1)
+    end
   end
 
   def play(sound)
@@ -1388,8 +1419,9 @@ class Scene_Task
     direction = Input.repeat?(Input::DOWN) ? 1 : (Input.repeat?(Input::UP) ? -1 : 0)
     page = Input.trigger?(Input::R) ? 1 : (Input.trigger?(Input::L) ? -1 : 0)
     if @detail_mode && @detail.bitmap
-      maximum = [@detail.bitmap.height-252,0].max
+      maximum = [@detail.bitmap.height-@detail_viewport.rect.height,0].max
       @scroll = [[@scroll + direction*28 + page*224, 0].max, maximum].min
+      draw_footer if @detail.oy != @scroll
       @detail.oy = @scroll
     elsif !@ids.empty? && (direction != 0 || page != 0)
       index = @selection[@category_index]
@@ -1402,7 +1434,7 @@ class Scene_Task
   end
 
   def dispose_ui
-    for sprite in [@detail,@overlay,@background]
+    for sprite in [@detail,@footer,@overlay,@background]
       next if sprite == nil
       sprite.bitmap.dispose if sprite.bitmap && !sprite.bitmap.disposed?
       sprite.dispose unless sprite.disposed?

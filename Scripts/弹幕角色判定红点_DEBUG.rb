@@ -6,16 +6,10 @@
 # 临时关闭：把下面 ENABLED = true 改成 ENABLED = false。
 # 此段应位于「弹幕系统」「|-弹幕系统自机判定」之后、Main 之前。
 #------------------------------------------------------------------------------
-# 大红点：普通弹幕 judge 的中心，screen_x / screen_y - 12。
-# 小红点：神枪(kind 2/3)、火花装饰(kind 5)的特殊中心，screen_y - 22；
-#         仅在这类未死亡弹幕存在时显示，两个判定中心目前并不相同。
-# 红点大小只为方便观察，不代表角色实际判定半径；白边用于看清红色背景。
-# 开关 171 关闭时隐藏红点；切换地图、进入菜单时随地图精灵释放。
+# 红点读取弹幕系统的公共判定点，显示大小仅供观察。
 #==============================================================================
 module DanmakuHitpointDebug
   ENABLED = true
-  NORMAL_Y_OFFSET = -12
-  SPECIAL_Y_OFFSET = -22
 
   # 直接用 Bitmap 生成红色圆点，无需添加图片素材。
   def self.create_dot(viewport, radius)
@@ -68,27 +62,13 @@ class Spriteset_Map
     return if @viewport2 == nil
     if @danmaku_hitpoint_debug_sprites == nil
       @danmaku_hitpoint_debug_sprites = [
-        DanmakuHitpointDebug.create_dot(@viewport2, 2),
-        DanmakuHitpointDebug.create_dot(@viewport2, 1)
+        DanmakuHitpointDebug.create_dot(@viewport2, 2)
       ]
     end
-    normal = @danmaku_hitpoint_debug_sprites[0]
-    special = @danmaku_hitpoint_debug_sprites[1]
-    normal.x = $game_player.screen_x
-    normal.y = $game_player.screen_y + DanmakuHitpointDebug::NORMAL_Y_OFFSET
-    normal.visible = true
-    special.x = normal.x
-    special.y = $game_player.screen_y + DanmakuHitpointDebug::SPECIAL_Y_OFFSET
-    special.visible = false
-    if @bullet != nil
-      for bullet in @bullet
-        next if bullet == nil || bullet.disposed? || bullet.dead
-        if bullet.kind == 2 || bullet.kind == 3 || bullet.kind == 5
-          special.visible = true
-          break
-        end
-      end
-    end
+    dot = @danmaku_hitpoint_debug_sprites[0]
+    dot.x = $game_player.danmaku_hit_x
+    dot.y = $game_player.danmaku_hit_y
+    dot.visible = true
   end
 
   alias danmaku_hitpoint_debug_original_dispose dispose

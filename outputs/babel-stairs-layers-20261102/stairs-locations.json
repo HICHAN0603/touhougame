@@ -1,0 +1,191 @@
+[
+  {
+    "map_id": 547,
+    "x": 26,
+    "y": 22,
+    "direction": "up",
+    "votes": 17
+  },
+  {
+    "map_id": 548,
+    "x": 14,
+    "y": 3,
+    "direction": "up",
+    "votes": 20
+  },
+  {
+    "map_id": 555,
+    "x": 59,
+    "y": 9,
+    "direction": "up",
+    "votes": 18
+  },
+  {
+    "map_id": 556,
+    "x": 10,
+    "y": 3,
+    "direction": "up",
+    "votes": 18
+  },
+  {
+    "map_id": 556,
+    "x": 78,
+    "y": 3,
+    "direction": "up",
+    "votes": 18
+  },
+  {
+    "map_id": 556,
+    "x": 44,
+    "y": 14,
+    "direction": "down",
+    "votes": 14
+  },
+  {
+    "map_id": 557,
+    "x": 44,
+    "y": 12,
+    "direction": "up",
+    "votes": 18
+  },
+  {
+    "map_id": 558,
+    "x": 10,
+    "y": 3,
+    "direction": "down",
+    "votes": 13
+  },
+  {
+    "map_id": 558,
+    "x": 78,
+    "y": 3,
+    "direction": "down",
+    "votes": 13
+  },
+  {
+    "map_id": 558,
+    "x": 44,
+    "y": 40,
+    "direction": "down",
+    "votes": 13
+  },
+  {
+    "map_id": 559,
+    "x": 40,
+    "y": 17,
+    "direction": "up",
+    "votes": 15
+  },
+  {
+    "map_id": 560,
+    "x": 7,
+    "y": 4,
+    "direction": "up",
+    "votes": 15
+  },
+  {
+    "map_id": 560,
+    "x": 37,
+    "y": 4,
+    "direction": "down",
+    "votes": 13
+  },
+  {
+    "map_id": 561,
+    "x": 16,
+    "y": 5,
+    "direction": "down",
+    "votes": 13
+  },
+  {
+    "map_id": 562,
+    "x": 18,
+    "y": 4,
+    "direction": "up",
+    "votes": 16
+  },
+  {
+    "map_id": 562,
+    "x": 10,
+    "y": 4,
+    "direction": "down",
+    "votes": 13
+  },
+  {
+    "map_id": 564,
+    "x": 10,
+    "y": 4,
+    "direction": "up",
+    "votes": 16
+  },
+  {
+    "map_id": 564,
+    "x": 18,
+    "y": 4,
+    "direction": "down",
+    "votes": 13
+  },
+  {
+    "map_id": 565,
+    "x": 18,
+    "y": 4,
+    "direction": "up",
+    "votes": 16
+  },
+  {
+    "map_id": 565,
+    "x": 10,
+    "y": 4,
+    "direction": "down",
+    "votes": 13
+  },
+  {
+    "map_id": 566,
+    "x": 10,
+    "y": 4,
+    "direction": "up",
+    "votes": 16
+  },
+  {
+    "map_id": 568,
+    "x": 12,
+    "y": 3,
+    "direction": "down",
+    "votes": 15
+  },
+  {
+    "map_id": 571,
+    "x": 30,
+    "y": 20,
+    "direction": "up",
+    "votes": 16
+  },
+  {
+    "map_id": 572,
+    "x": 56,
+    "y": 3,
+    "direction": "up",
+    "votes": 16
+  },
+  {
+    "map_id": 572,
+    "x": 12,
+    "y": 3,
+    "direction": "down",
+    "votes": 14
+  },
+  {
+    "map_id": 574,
+    "x": 10,
+    "y": 37,
+    "direction": "down",
+    "votes": 12
+  },
+  {
+    "map_id": 574,
+    "x": 24,
+    "y": 6,
+    "direction": "up",
+    "votes": 4
+  }
+]
